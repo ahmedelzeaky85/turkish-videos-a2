@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 17,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "tr-a2-day17-s01",
+   "fr": "Önce soğanı doğrayın.",
+   "ar": "الأول قطع البصل",
+   "bytes": 15744
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "tr-a2-day17-s02",
+   "fr": "Tavaya biraz yağ koyun.",
+   "ar": "حط شوية زيت في المقلاة",
+   "bytes": 15168
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "tr-a2-day17-s03",
+   "fr": "Domatesleri ekleyin.",
+   "ar": "ضيف الطماطم",
+   "bytes": 13632
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "tr-a2-day17-s04",
+   "fr": "Yirmi dakika pişirin.",
+   "ar": "اطبخه عشرين دقيقة",
+   "bytes": 13248
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "tr-a2-day17-s05",
+   "fr": "Tuz ve biber ekleyin.",
+   "ar": "ضيف ملح وفلفل",
+   "bytes": 18048
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "tr-a2-day17-s06",
+   "fr": "Yumurtaları çırpın.",
+   "ar": "اخفق البيض",
+   "bytes": 12864
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "tr-a2-day17-s07",
+   "fr": "Fırını yüz seksen dereceye ısıtın.",
+   "ar": "سخن الفرن على مية وتمانين درجة",
+   "bytes": 20928
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "tr-a2-day17-s08",
+   "fr": "Sıcak servis yapın.",
+   "ar": "قدمه سخن",
+   "bytes": 14784
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "tr-a2-day17-s09",
+   "fr": "Bu tarif çok kolay.",
+   "ar": "الوصفة دي سهلة أوي",
+   "bytes": 14784
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "tr-a2-day17-s10",
+   "fr": "Afiyet olsun!",
+   "ar": "بالهنا والشفا!",
+   "bytes": 12288
+  }
+ ]
+}
