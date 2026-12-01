@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "tr-a2-day13-s01",
+   "fr": "Yarın ne yapacaksın?",
+   "ar": "هتعمل إيه بكرة؟",
+   "bytes": 12864
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "tr-a2-day13-s02",
+   "fr": "Seneye Türkiye'ye gideceğim.",
+   "ar": "السنة الجاية هسافر تركيا",
+   "bytes": 17664
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "tr-a2-day13-s03",
+   "fr": "Önümüzdeki hafta yeni bir işe başlayacağım.",
+   "ar": "الأسبوع الجاي هبدأ شغل جديد",
+   "bytes": 21888
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "tr-a2-day13-s04",
+   "fr": "Akşam arkadaşlarımla yemek yiyeceğiz.",
+   "ar": "بالليل هناكل مع أصحابي",
+   "bytes": 21888
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "tr-a2-day13-s05",
+   "fr": "Belki yarın yağmur yağar.",
+   "ar": "يمكن تمطر بكرة",
+   "bytes": 19392
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "tr-a2-day13-s06",
+   "fr": "Bir araba almayı düşünüyorum.",
+   "ar": "بفكر أشتري عربية",
+   "bytes": 18432
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "tr-a2-day13-s07",
+   "fr": "Yaz tatilinde İngilizce kursuna gideceğim.",
+   "ar": "في إجازة الصيف هروح كورس إنجليزي",
+   "bytes": 23808
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "tr-a2-day13-s08",
+   "fr": "Seni yarın arayacağım.",
+   "ar": "هكلمك بكرة",
+   "bytes": 13824
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "tr-a2-day13-s09",
+   "fr": "Önümüzdeki ay taşınacağız.",
+   "ar": "الشهر الجاي هننقل",
+   "bytes": 16704
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "tr-a2-day13-s10",
+   "fr": "Hedefim Türkçeyi iyi öğrenmek.",
+   "ar": "هدفي أتعلم التركي كويس",
+   "bytes": 22272
+  }
+ ]
+}
