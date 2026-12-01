@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "tr-a2-day22-s01",
+   "fr": "Hiç Türkiye'ye gittin mi?",
+   "ar": "روحت تركيا قبل كده؟",
+   "bytes": 16128
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "tr-a2-day22-s02",
+   "fr": "Evet, iki kere gittim.",
+   "ar": "أيوه، رحت مرتين",
+   "bytes": 16128
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "tr-a2-day22-s03",
+   "fr": "Daha önce hiç sushi yemedim.",
+   "ar": "عمري ما أكلت سوشي",
+   "bytes": 19392
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "tr-a2-day22-s04",
+   "fr": "Beş yıl önce bu şehre taşındım.",
+   "ar": "اتنقلت المدينة دي من خمس سنين",
+   "bytes": 18624
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "tr-a2-day22-s05",
+   "fr": "Küçükken yüzmeyi öğrendim.",
+   "ar": "اتعلمت العوم وأنا صغير",
+   "bytes": 18432
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "tr-a2-day22-s06",
+   "fr": "Geçen yıl yeni bir iş buldum.",
+   "ar": "السنة اللي فاتت لقيت شغل جديد",
+   "bytes": 17088
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "tr-a2-day22-s07",
+   "fr": "Hiç uçağa bindin mi?",
+   "ar": "ركبت طيارة قبل كده؟",
+   "bytes": 13248
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "tr-a2-day22-s08",
+   "fr": "Bu filmi daha önce izlemiştim.",
+   "ar": "كنت شفت الفيلم ده قبل كده",
+   "bytes": 18624
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "tr-a2-day22-s09",
+   "fr": "Üniversiteden iki yıl önce mezun oldum.",
+   "ar": "اتخرجت من الجامعة من سنتين",
+   "bytes": 22464
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "tr-a2-day22-s10",
+   "fr": "Hayatımın en güzel gezisiydi.",
+   "ar": "كانت أحلى رحلة في حياتي",
+   "bytes": 22464
+  }
+ ]
+}

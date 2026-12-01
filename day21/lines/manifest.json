@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "tr-a2-day21-s01",
+   "fr": "Cumartesi akşamı bize gelir misin?",
+   "ar": "تيجي عندنا السبت بالليل؟",
+   "bytes": 20352
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "tr-a2-day21-s02",
+   "fr": "Doğum günüme davetlisin.",
+   "ar": "إنت مدعو لعيد ميلادي",
+   "bytes": 16128
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "tr-a2-day21-s03",
+   "fr": "Çok isterdim ama müsait değilim.",
+   "ar": "كنت أتمنى بس مش فاضي",
+   "bytes": 20928
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "tr-a2-day21-s04",
+   "fr": "Saat kaçta başlıyor?",
+   "ar": "بيبدأ الساعة كام؟",
+   "bytes": 14592
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "tr-a2-day21-s05",
+   "fr": "Yanına bir şey getireyim mi?",
+   "ar": "أجيب معايا حاجة؟",
+   "bytes": 15168
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "tr-a2-day21-s06",
+   "fr": "Davetin için teşekkür ederim.",
+   "ar": "شكراً على الدعوة",
+   "bytes": 15744
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "tr-a2-day21-s07",
+   "fr": "Adresi bana gönderir misin?",
+   "ar": "تبعتلي العنوان؟",
+   "bytes": 17472
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "tr-a2-day21-s08",
+   "fr": "Sizi evimizde ağırlamaktan mutlu oluruz.",
+   "ar": "هنكون سعداء باستضافتكم في بيتنا",
+   "bytes": 25344
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "tr-a2-day21-s09",
+   "fr": "Gelemeyeceğim, kusura bakma.",
+   "ar": "مش هقدر أجي، معلش",
+   "bytes": 18432
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "tr-a2-day21-s10",
+   "fr": "Çok güzel bir akşamdı.",
+   "ar": "كانت ليلة جميلة جداً",
+   "bytes": 16128
+  }
+ ]
+}
