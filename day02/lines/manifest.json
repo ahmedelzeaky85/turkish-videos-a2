@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "tr-a2-day02-s01",
+   "fr": "Hafta sonu ne yaptın?",
+   "ar": "عملت إيه في الويك إند؟",
+   "bytes": 11904
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "tr-a2-day02-s02",
+   "fr": "Cumartesi günü alışverişe çıktım.",
+   "ar": "يوم السبت خرجت أتسوق",
+   "bytes": 19008
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "tr-a2-day02-s03",
+   "fr": "Pazar günü evde dinlendim.",
+   "ar": "يوم الأحد ارتحت في البيت",
+   "bytes": 19584
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "tr-a2-day02-s04",
+   "fr": "Annemi ziyaret ettim.",
+   "ar": "زرت أمي",
+   "bytes": 19008
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "tr-a2-day02-s05",
+   "fr": "Akşam yemeğini birlikte yedik.",
+   "ar": "أكلنا العشا مع بعض",
+   "bytes": 19584
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "tr-a2-day02-s06",
+   "fr": "Biraz kitap okudum.",
+   "ar": "قريت كتاب شوية",
+   "bytes": 12672
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "tr-a2-day02-s07",
+   "fr": "Televizyon izlemedim.",
+   "ar": "ما شفتش التلفزيون",
+   "bytes": 14208
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "tr-a2-day02-s08",
+   "fr": "Hafta sonu çok güzeldi.",
+   "ar": "الويك إند كان جميل جداً",
+   "bytes": 17472
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "tr-a2-day02-s09",
+   "fr": "Yarın okula gideceğim.",
+   "ar": "بكرة هروح المدرسة",
+   "bytes": 14592
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "tr-a2-day02-s10",
+   "fr": "Hafta sonunu çok seviyorum.",
+   "ar": "بحب الويك إند أوي",
+   "bytes": 17664
+  }
+ ]
+}
