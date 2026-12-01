@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 28,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "tr-a2-day28-s01",
+   "fr": "Bu paketi göndermek istiyorum.",
+   "ar": "عايز أبعت الطرد ده",
+   "bytes": 15744
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "tr-a2-day28-s02",
+   "fr": "Pul kaç lira?",
+   "ar": "الطابع بكام؟",
+   "bytes": 13248
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "tr-a2-day28-s03",
+   "fr": "Hesap açmak istiyorum.",
+   "ar": "عايز أفتح حساب",
+   "bytes": 15168
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "tr-a2-day28-s04",
+   "fr": "Bankamatik nerede?",
+   "ar": "فين ماكينة الصراف؟",
+   "bytes": 13248
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "tr-a2-day28-s05",
+   "fr": "Kartımı unuttum.",
+   "ar": "نسيت كارتي",
+   "bytes": 12288
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "tr-a2-day28-s06",
+   "fr": "Para çekmek istiyorum.",
+   "ar": "عايز أسحب فلوس",
+   "bytes": 13248
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "tr-a2-day28-s07",
+   "fr": "Havale yapmak mümkün mü?",
+   "ar": "ممكن أعمل تحويل؟",
+   "bytes": 18432
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "tr-a2-day28-s08",
+   "fr": "Kimliğinizi gösterir misiniz?",
+   "ar": "ممكن تورجيني الهوية؟",
+   "bytes": 14784
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "tr-a2-day28-s09",
+   "fr": "Şifrenizi girin.",
+   "ar": "اكتب الرقم السري",
+   "bytes": 12288
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "tr-a2-day28-s10",
+   "fr": "İşlem tamamlandı.",
+   "ar": "العملية خلصت",
+   "bytes": 15168
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "tr-a2-day27-s01",
+   "fr": "Valizimi hazırladım.",
+   "ar": "جهزت شنطتي",
+   "bytes": 13248
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "tr-a2-day27-s02",
+   "fr": "Pasaportunu yanına aldın mı?",
+   "ar": "خدت جواز سفرك معاك؟",
+   "bytes": 17088
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "tr-a2-day27-s03",
+   "fr": "Uçuş saat altıda.",
+   "ar": "الطيران الساعة ستة",
+   "bytes": 16704
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "tr-a2-day27-s04",
+   "fr": "Havalimanına iki saat önce gitmeliyiz.",
+   "ar": "لازم نروح المطار قبلها بساعتين",
+   "bytes": 23424
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "tr-a2-day27-s05",
+   "fr": "Bavul çok ağır.",
+   "ar": "الشنطة تقيلة أوي",
+   "bytes": 13632
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "tr-a2-day27-s06",
+   "fr": "Biletimi internetten aldım.",
+   "ar": "اشتريت تذكرتي من النت",
+   "bytes": 16512
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "tr-a2-day27-s07",
+   "fr": "Vizem hazır.",
+   "ar": "التأشيرة جاهزة",
+   "bytes": 9984
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "tr-a2-day27-s08",
+   "fr": "Otele taksiyle gideceğiz.",
+   "ar": "هنروح الفندق بتاكسي",
+   "bytes": 16512
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "tr-a2-day27-s09",
+   "fr": "Kapı numarası kaç?",
+   "ar": "رقم البوابة كام؟",
+   "bytes": 12864
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "tr-a2-day27-s10",
+   "fr": "İyi yolculuklar!",
+   "ar": "رحلة سعيدة!",
+   "bytes": 12288
+  }
+ ]
+}
