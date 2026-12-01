@@ -1,0 +1,1032 @@
+{
+ "level": "a2",
+ "day": 30,
+ "count": 128,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "tr-a2-day30r-001",
+   "fr": "Seviyenin büyük tekrarına hoş geldiniz.",
+   "ar": "أهلاً بيك في المراجعة الكبيرة للمستوى",
+   "bytes": 23232
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "tr-a2-day30r-002",
+   "fr": "Her günün en önemli cümlelerini birlikte tekrar edeceğiz.",
+   "ar": "هنراجع مع بعض أهم جمل كل يوم",
+   "bytes": 29952
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "tr-a2-day30r-003",
+   "fr": "Gün 1 : Dün.",
+   "ar": "اليوم 1 : الماضي: أمس",
+   "bytes": 13632
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "tr-a2-day30r-004",
+   "fr": "Dün akşam sinemaya gittik.",
+   "ar": "إمبارح بالليل رحنا السينما",
+   "bytes": 13248
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "tr-a2-day30r-005",
+   "fr": "Film çok güzeldi.",
+   "ar": "الفيلم كان حلو أوي",
+   "bytes": 14208
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "tr-a2-day30r-006",
+   "fr": "Erken uyudum.",
+   "ar": "نمت بدري",
+   "bytes": 10752
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "tr-a2-day30r-007",
+   "fr": "Dün ne yaptın?",
+   "ar": "عملت إيه إمبارح؟",
+   "bytes": 11328
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "tr-a2-day30r-008",
+   "fr": "Gün 2 : Hafta sonu.",
+   "ar": "اليوم 2 : نهاية الأسبوع",
+   "bytes": 18048
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "tr-a2-day30r-009",
+   "fr": "Cumartesi günü alışverişe çıktım.",
+   "ar": "يوم السبت خرجت أتسوق",
+   "bytes": 18432
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "tr-a2-day30r-010",
+   "fr": "Biraz kitap okudum.",
+   "ar": "قريت كتاب شوية",
+   "bytes": 11904
+  },
+  {
+   "line": 11,
+   "file": "day30-line011.mp3",
+   "sentence_id": "tr-a2-day30r-011",
+   "fr": "Yarın okula gideceğim.",
+   "ar": "بكرة هروح المدرسة",
+   "bytes": 12864
+  },
+  {
+   "line": 12,
+   "file": "day30-line012.mp3",
+   "sentence_id": "tr-a2-day30r-012",
+   "fr": "Annemi ziyaret ettim.",
+   "ar": "زرت أمي",
+   "bytes": 13248
+  },
+  {
+   "line": 13,
+   "file": "day30-line013.mp3",
+   "sentence_id": "tr-a2-day30r-013",
+   "fr": "Gün 3 : Tatil.",
+   "ar": "اليوم 3 : الإجازة",
+   "bytes": 18048
+  },
+  {
+   "line": 14,
+   "file": "day30-line014.mp3",
+   "sentence_id": "tr-a2-day30r-014",
+   "fr": "Denizin yanında bir otelde kaldık.",
+   "ar": "قعدنا في فندق جنب البحر",
+   "bytes": 19008
+  },
+  {
+   "line": 15,
+   "file": "day30-line015.mp3",
+   "sentence_id": "tr-a2-day30r-015",
+   "fr": "Tatil iki hafta sürdü.",
+   "ar": "الإجازة استمرت أسبوعين",
+   "bytes": 15168
+  },
+  {
+   "line": 16,
+   "file": "day30-line016.mp3",
+   "sentence_id": "tr-a2-day30r-016",
+   "fr": "Tatilden dönmek istemedim.",
+   "ar": "ما كنتش عايز أرجع من الإجازة",
+   "bytes": 13632
+  },
+  {
+   "line": 17,
+   "file": "day30-line017.mp3",
+   "sentence_id": "tr-a2-day30r-017",
+   "fr": "Güzel fotoğraflar çektim.",
+   "ar": "صورت صور حلوة",
+   "bytes": 15168
+  },
+  {
+   "line": 18,
+   "file": "day30-line018.mp3",
+   "sentence_id": "tr-a2-day30r-018",
+   "fr": "Gün 4 : Hava durumu.",
+   "ar": "اليوم 4 : الطقس",
+   "bytes": 17664
+  },
+  {
+   "line": 19,
+   "file": "day30-line019.mp3",
+   "sentence_id": "tr-a2-day30r-019",
+   "fr": "Hava güneşli ve sıcak.",
+   "ar": "الجو مشمس وحر",
+   "bytes": 14784
+  },
+  {
+   "line": 20,
+   "file": "day30-line020.mp3",
+   "sentence_id": "tr-a2-day30r-020",
+   "fr": "Şemsiyeni unutma.",
+   "ar": "ما تنساش الشمسية",
+   "bytes": 11904
+  },
+  {
+   "line": 21,
+   "file": "day30-line021.mp3",
+   "sentence_id": "tr-a2-day30r-021",
+   "fr": "Yazın hava çok nemli.",
+   "ar": "في الصيف الجو رطب أوي",
+   "bytes": 14208
+  },
+  {
+   "line": 22,
+   "file": "day30-line022.mp3",
+   "sentence_id": "tr-a2-day30r-022",
+   "fr": "Kışın çok kar yağıyor.",
+   "ar": "في الشتا الثلج بينزل كتير",
+   "bytes": 14208
+  },
+  {
+   "line": 23,
+   "file": "day30-line023.mp3",
+   "sentence_id": "tr-a2-day30r-023",
+   "fr": "Gün 5 : Doktorda.",
+   "ar": "اليوم 5 : عند الطبيب",
+   "bytes": 16704
+  },
+  {
+   "line": 24,
+   "file": "day30-line024.mp3",
+   "sentence_id": "tr-a2-day30r-024",
+   "fr": "Ateşim var.",
+   "ar": "عندي حرارة",
+   "bytes": 9408
+  },
+  {
+   "line": 25,
+   "file": "day30-line025.mp3",
+   "sentence_id": "tr-a2-day30r-025",
+   "fr": "Ne zamandır hastasınız?",
+   "ar": "من إمتى وإنت تعبان؟",
+   "bytes": 14592
+  },
+  {
+   "line": 26,
+   "file": "day30-line026.mp3",
+   "sentence_id": "tr-a2-day30r-026",
+   "fr": "Üç gün dinlenin.",
+   "ar": "ارتاح تلات أيام",
+   "bytes": 10752
+  },
+  {
+   "line": 27,
+   "file": "day30-line027.mp3",
+   "sentence_id": "tr-a2-day30r-027",
+   "fr": "Randevu almak istiyorum.",
+   "ar": "عايز أحجز موعد",
+   "bytes": 16128
+  },
+  {
+   "line": 28,
+   "file": "day30-line028.mp3",
+   "sentence_id": "tr-a2-day30r-028",
+   "fr": "Gün 7 : Yol tarifi.",
+   "ar": "اليوم 7 : السؤال عن الطريق",
+   "bytes": 17664
+  },
+  {
+   "line": 29,
+   "file": "day30-line029.mp3",
+   "sentence_id": "tr-a2-day30r-029",
+   "fr": "Düz gidin.",
+   "ar": "امشي على طول",
+   "bytes": 9408
+  },
+  {
+   "line": 30,
+   "file": "day30-line030.mp3",
+   "sentence_id": "tr-a2-day30r-030",
+   "fr": "Yürüyerek on dakika sürer.",
+   "ar": "بتاخد عشر دقايق مشي",
+   "bytes": 15744
+  },
+  {
+   "line": 31,
+   "file": "day30-line031.mp3",
+   "sentence_id": "tr-a2-day30r-031",
+   "fr": "Haritada gösterir misiniz?",
+   "ar": "ممكن تورجهالي على الخريطة؟",
+   "bytes": 14592
+  },
+  {
+   "line": 32,
+   "file": "day30-line032.mp3",
+   "sentence_id": "tr-a2-day30r-032",
+   "fr": "Soldaki büyük binadır.",
+   "ar": "هي المبنى الكبير على الشمال",
+   "bytes": 14592
+  },
+  {
+   "line": 33,
+   "file": "day30-line033.mp3",
+   "sentence_id": "tr-a2-day30r-033",
+   "fr": "Gün 8 : Ulaşım.",
+   "ar": "اليوم 8 : المواصلات",
+   "bytes": 17472
+  },
+  {
+   "line": 34,
+   "file": "day30-line034.mp3",
+   "sentence_id": "tr-a2-day30r-034",
+   "fr": "Bir bilet kaç lira?",
+   "ar": "التذكرة بكام ليرة؟",
+   "bytes": 12288
+  },
+  {
+   "line": 35,
+   "file": "day30-line035.mp3",
+   "sentence_id": "tr-a2-day30r-035",
+   "fr": "Taksiyle gitmek istiyorum.",
+   "ar": "عايز أروح بتاكسي",
+   "bytes": 14208
+  },
+  {
+   "line": 36,
+   "file": "day30-line036.mp3",
+   "sentence_id": "tr-a2-day30r-036",
+   "fr": "Otobüs yirmi dakika rötarlı.",
+   "ar": "الأتوبيس متأخر عشرين دقيقة",
+   "bytes": 18048
+  },
+  {
+   "line": 37,
+   "file": "day30-line037.mp3",
+   "sentence_id": "tr-a2-day30r-037",
+   "fr": "Tren saat kaçta kalkıyor?",
+   "ar": "القطر بيتحرك الساعة كام؟",
+   "bytes": 15744
+  },
+  {
+   "line": 38,
+   "file": "day30-line038.mp3",
+   "sentence_id": "tr-a2-day30r-038",
+   "fr": "Gün 9 : Otelde.",
+   "ar": "اليوم 9 : في الفندق",
+   "bytes": 17088
+  },
+  {
+   "line": 39,
+   "file": "day30-line039.mp3",
+   "sentence_id": "tr-a2-day30r-039",
+   "fr": "İki kişilik bir oda istiyorum.",
+   "ar": "عايز أوضة لشخصين",
+   "bytes": 15168
+  },
+  {
+   "line": 40,
+   "file": "day30-line040.mp3",
+   "sentence_id": "tr-a2-day30r-040",
+   "fr": "Wi-Fi şifresi nedir?",
+   "ar": "إيه باسورد الواي فاي؟",
+   "bytes": 14208
+  },
+  {
+   "line": 41,
+   "file": "day30-line041.mp3",
+   "sentence_id": "tr-a2-day30r-041",
+   "fr": "Çıkış saati kaçta?",
+   "ar": "معاد الخروج الساعة كام؟",
+   "bytes": 13248
+  },
+  {
+   "line": 42,
+   "file": "day30-line042.mp3",
+   "sentence_id": "tr-a2-day30r-042",
+   "fr": "Kahvaltı fiyata dahil mi?",
+   "ar": "الفطار داخل في السعر؟",
+   "bytes": 16512
+  },
+  {
+   "line": 43,
+   "file": "day30-line043.mp3",
+   "sentence_id": "tr-a2-day30r-043",
+   "fr": "Gün 10 : Giysiler.",
+   "ar": "اليوم 10 : الملابس",
+   "bytes": 18624
+  },
+  {
+   "line": 44,
+   "file": "day30-line044.mp3",
+   "sentence_id": "tr-a2-day30r-044",
+   "fr": "Hangi bedeni giyiyorsunuz?",
+   "ar": "بتلبس أنهي مقاس؟",
+   "bytes": 13632
+  },
+  {
+   "line": 45,
+   "file": "day30-line045.mp3",
+   "sentence_id": "tr-a2-day30r-045",
+   "fr": "Bu ceket çok pahalı.",
+   "ar": "الجاكيت ده غالي أوي",
+   "bytes": 15744
+  },
+  {
+   "line": 46,
+   "file": "day30-line046.mp3",
+   "sentence_id": "tr-a2-day30r-046",
+   "fr": "Kırmızı elbiseyi beğendim.",
+   "ar": "عجبني الفستان الأحمر",
+   "bytes": 14592
+  },
+  {
+   "line": 47,
+   "file": "day30-line047.mp3",
+   "sentence_id": "tr-a2-day30r-047",
+   "fr": "Daha küçük bedeni var mı?",
+   "ar": "فيه مقاس أصغر؟",
+   "bytes": 16128
+  },
+  {
+   "line": 48,
+   "file": "day30-line048.mp3",
+   "sentence_id": "tr-a2-day30r-048",
+   "fr": "Gün 11 : Karşılaştırma.",
+   "ar": "اليوم 11 : المقارنة",
+   "bytes": 21312
+  },
+  {
+   "line": 49,
+   "file": "day30-line049.mp3",
+   "sentence_id": "tr-a2-day30r-049",
+   "fr": "İstanbul Ankara'dan daha büyük.",
+   "ar": "إسطنبول أكبر من أنقرة",
+   "bytes": 17664
+  },
+  {
+   "line": 50,
+   "file": "day30-line050.mp3",
+   "sentence_id": "tr-a2-day30r-050",
+   "fr": "Bu ev kadar büyük değil.",
+   "ar": "مش في كبر البيت ده",
+   "bytes": 13824
+  },
+  {
+   "line": 51,
+   "file": "day30-line051.mp3",
+   "sentence_id": "tr-a2-day30r-051",
+   "fr": "Bence bu daha rahat.",
+   "ar": "في رأيي ده أريح",
+   "bytes": 11904
+  },
+  {
+   "line": 52,
+   "file": "day30-line052.mp3",
+   "sentence_id": "tr-a2-day30r-052",
+   "fr": "Ben senden daha uzunum.",
+   "ar": "أنا أطول منك",
+   "bytes": 14208
+  },
+  {
+   "line": 53,
+   "file": "day30-line053.mp3",
+   "sentence_id": "tr-a2-day30r-053",
+   "fr": "Gün 13 : Gelecek planları.",
+   "ar": "اليوم 13 : الخطط المستقبلية",
+   "bytes": 24384
+  },
+  {
+   "line": 54,
+   "file": "day30-line054.mp3",
+   "sentence_id": "tr-a2-day30r-054",
+   "fr": "Seneye Türkiye'ye gideceğim.",
+   "ar": "السنة الجاية هسافر تركيا",
+   "bytes": 14592
+  },
+  {
+   "line": 55,
+   "file": "day30-line055.mp3",
+   "sentence_id": "tr-a2-day30r-055",
+   "fr": "Bir araba almayı düşünüyorum.",
+   "ar": "بفكر أشتري عربية",
+   "bytes": 15168
+  },
+  {
+   "line": 56,
+   "file": "day30-line056.mp3",
+   "sentence_id": "tr-a2-day30r-056",
+   "fr": "Önümüzdeki ay taşınacağız.",
+   "ar": "الشهر الجاي هننقل",
+   "bytes": 15552
+  },
+  {
+   "line": 57,
+   "file": "day30-line057.mp3",
+   "sentence_id": "tr-a2-day30r-057",
+   "fr": "Akşam arkadaşlarımla yemek yiyeceğiz.",
+   "ar": "بالليل هناكل مع أصحابي",
+   "bytes": 19584
+  },
+  {
+   "line": 58,
+   "file": "day30-line058.mp3",
+   "sentence_id": "tr-a2-day30r-058",
+   "fr": "Gün 14 : Hobiler.",
+   "ar": "اليوم 14 : الهوايات",
+   "bytes": 18432
+  },
+  {
+   "line": 59,
+   "file": "day30-line059.mp3",
+   "sentence_id": "tr-a2-day30r-059",
+   "fr": "Resim yapmayı çok severim.",
+   "ar": "بحب الرسم أوي",
+   "bytes": 15168
+  },
+  {
+   "line": 60,
+   "file": "day30-line060.mp3",
+   "sentence_id": "tr-a2-day30r-060",
+   "fr": "Gitar çalmayı öğreniyorum.",
+   "ar": "بتعلم أعزف جيتار",
+   "bytes": 14208
+  },
+  {
+   "line": 61,
+   "file": "day30-line061.mp3",
+   "sentence_id": "tr-a2-day30r-061",
+   "fr": "Yemek yapmak benim hobim.",
+   "ar": "الطبخ هوايتي",
+   "bytes": 14784
+  },
+  {
+   "line": 62,
+   "file": "day30-line062.mp3",
+   "sentence_id": "tr-a2-day30r-062",
+   "fr": "Futbol oynamayı seviyorum.",
+   "ar": "بحب ألعب كورة",
+   "bytes": 14784
+  },
+  {
+   "line": 63,
+   "file": "day30-line063.mp3",
+   "sentence_id": "tr-a2-day30r-063",
+   "fr": "Gün 15 : İş.",
+   "ar": "اليوم 15 : العمل",
+   "bytes": 14784
+  },
+  {
+   "line": 64,
+   "file": "day30-line064.mp3",
+   "sentence_id": "tr-a2-day30r-064",
+   "fr": "Bir bankada çalışıyorum.",
+   "ar": "بشتغل في بنك",
+   "bytes": 13632
+  },
+  {
+   "line": 65,
+   "file": "day30-line065.mp3",
+   "sentence_id": "tr-a2-day30r-065",
+   "fr": "İş arıyorum.",
+   "ar": "بدور على شغل",
+   "bytes": 10944
+  },
+  {
+   "line": 66,
+   "file": "day30-line066.mp3",
+   "sentence_id": "tr-a2-day30r-066",
+   "fr": "Ofise metroyla gidiyorum.",
+   "ar": "بروح المكتب بالمترو",
+   "bytes": 14208
+  },
+  {
+   "line": 67,
+   "file": "day30-line067.mp3",
+   "sentence_id": "tr-a2-day30r-067",
+   "fr": "Bugün toplantım var.",
+   "ar": "عندي اجتماع النهارده",
+   "bytes": 13632
+  },
+  {
+   "line": 68,
+   "file": "day30-line068.mp3",
+   "sentence_id": "tr-a2-day30r-068",
+   "fr": "Gün 16 : Telefon konuşması.",
+   "ar": "اليوم 16 : المكالمات",
+   "bytes": 19968
+  },
+  {
+   "line": 69,
+   "file": "day30-line069.mp3",
+   "sentence_id": "tr-a2-day30r-069",
+   "fr": "Ahmet Bey ile görüşebilir miyim?",
+   "ar": "ممكن أتكلم مع أستاذ أحمد؟",
+   "bytes": 14592
+  },
+  {
+   "line": 70,
+   "file": "day30-line070.mp3",
+   "sentence_id": "tr-a2-day30r-070",
+   "fr": "Sesiniz çok kesiliyor.",
+   "ar": "صوتك بيقطع أوي",
+   "bytes": 14592
+  },
+  {
+   "line": 71,
+   "file": "day30-line071.mp3",
+   "sentence_id": "tr-a2-day30r-071",
+   "fr": "Yanlış numara aradınız.",
+   "ar": "إنت اتصلت برقم غلط",
+   "bytes": 13824
+  },
+  {
+   "line": 72,
+   "file": "day30-line072.mp3",
+   "sentence_id": "tr-a2-day30r-072",
+   "fr": "Daha sonra tekrar arayabilir misiniz?",
+   "ar": "ممكن تتصل تاني بعدين؟",
+   "bytes": 17664
+  },
+  {
+   "line": 73,
+   "file": "day30-line073.mp3",
+   "sentence_id": "tr-a2-day30r-073",
+   "fr": "Gün 17 : Yemek tarifi.",
+   "ar": "اليوم 17 : وصفة طعام",
+   "bytes": 20928
+  },
+  {
+   "line": 74,
+   "file": "day30-line074.mp3",
+   "sentence_id": "tr-a2-day30r-074",
+   "fr": "Tavaya biraz yağ koyun.",
+   "ar": "حط شوية زيت في المقلاة",
+   "bytes": 13824
+  },
+  {
+   "line": 75,
+   "file": "day30-line075.mp3",
+   "sentence_id": "tr-a2-day30r-075",
+   "fr": "Yumurtaları çırpın.",
+   "ar": "اخفق البيض",
+   "bytes": 13632
+  },
+  {
+   "line": 76,
+   "file": "day30-line076.mp3",
+   "sentence_id": "tr-a2-day30r-076",
+   "fr": "Bu tarif çok kolay.",
+   "ar": "الوصفة دي سهلة أوي",
+   "bytes": 12672
+  },
+  {
+   "line": 77,
+   "file": "day30-line077.mp3",
+   "sentence_id": "tr-a2-day30r-077",
+   "fr": "Yirmi dakika pişirin.",
+   "ar": "اطبخه عشرين دقيقة",
+   "bytes": 12864
+  },
+  {
+   "line": 78,
+   "file": "day30-line078.mp3",
+   "sentence_id": "tr-a2-day30r-078",
+   "fr": "Gün 19 : Şehir.",
+   "ar": "اليوم 19 : المدينة",
+   "bytes": 14784
+  },
+  {
+   "line": 79,
+   "file": "day30-line079.mp3",
+   "sentence_id": "tr-a2-day30r-079",
+   "fr": "Merkezde güzel bir park var.",
+   "ar": "في وسط البلد فيه حديقة حلوة",
+   "bytes": 16128
+  },
+  {
+   "line": 80,
+   "file": "day30-line080.mp3",
+   "sentence_id": "tr-a2-day30r-080",
+   "fr": "Eski şehir çok tarihî.",
+   "ar": "المدينة القديمة تاريخية جداً",
+   "bytes": 15744
+  },
+  {
+   "line": 81,
+   "file": "day30-line081.mp3",
+   "sentence_id": "tr-a2-day30r-081",
+   "fr": "Hastane buraya yakın.",
+   "ar": "المستشفى قريب من هنا",
+   "bytes": 12864
+  },
+  {
+   "line": 82,
+   "file": "day30-line082.mp3",
+   "sentence_id": "tr-a2-day30r-082",
+   "fr": "Caddede çok mağaza var.",
+   "ar": "في الشارع محلات كتير",
+   "bytes": 16128
+  },
+  {
+   "line": 83,
+   "file": "day30-line083.mp3",
+   "sentence_id": "tr-a2-day30r-083",
+   "fr": "Gün 20 : Evde sorunlar.",
+   "ar": "اليوم 20 : مشاكل في البيت",
+   "bytes": 20544
+  },
+  {
+   "line": 84,
+   "file": "day30-line084.mp3",
+   "sentence_id": "tr-a2-day30r-084",
+   "fr": "Elektrik kesildi.",
+   "ar": "الكهربا اتقطعت",
+   "bytes": 11328
+  },
+  {
+   "line": 85,
+   "file": "day30-line085.mp3",
+   "sentence_id": "tr-a2-day30r-085",
+   "fr": "Kapı kilitli kaldı.",
+   "ar": "الباب اتقفل علينا",
+   "bytes": 14208
+  },
+  {
+   "line": 86,
+   "file": "day30-line086.mp3",
+   "sentence_id": "tr-a2-day30r-086",
+   "fr": "Isıtma sistemi yeterince ısıtmıyor.",
+   "ar": "التدفئة مش بتدفي كفاية",
+   "bytes": 19392
+  },
+  {
+   "line": 87,
+   "file": "day30-line087.mp3",
+   "sentence_id": "tr-a2-day30r-087",
+   "fr": "Çamaşır makinesi bozuldu.",
+   "ar": "الغسالة باظت",
+   "bytes": 16512
+  },
+  {
+   "line": 88,
+   "file": "day30-line088.mp3",
+   "sentence_id": "tr-a2-day30r-088",
+   "fr": "Gün 21 : Davet.",
+   "ar": "اليوم 21 : الدعوات",
+   "bytes": 19008
+  },
+  {
+   "line": 89,
+   "file": "day30-line089.mp3",
+   "sentence_id": "tr-a2-day30r-089",
+   "fr": "Doğum günüme davetlisin.",
+   "ar": "إنت مدعو لعيد ميلادي",
+   "bytes": 14208
+  },
+  {
+   "line": 90,
+   "file": "day30-line090.mp3",
+   "sentence_id": "tr-a2-day30r-090",
+   "fr": "Davetin için teşekkür ederim.",
+   "ar": "شكراً على الدعوة",
+   "bytes": 17088
+  },
+  {
+   "line": 91,
+   "file": "day30-line091.mp3",
+   "sentence_id": "tr-a2-day30r-091",
+   "fr": "Gelemeyeceğim, kusura bakma.",
+   "ar": "مش هقدر أجي، معلش",
+   "bytes": 16128
+  },
+  {
+   "line": 92,
+   "file": "day30-line092.mp3",
+   "sentence_id": "tr-a2-day30r-092",
+   "fr": "Saat kaçta başlıyor?",
+   "ar": "بيبدأ الساعة كام؟",
+   "bytes": 14592
+  },
+  {
+   "line": 93,
+   "file": "day30-line093.mp3",
+   "sentence_id": "tr-a2-day30r-093",
+   "fr": "Gün 22 : Geçmiş deneyimler.",
+   "ar": "اليوم 22 : التجارب السابقة",
+   "bytes": 23808
+  },
+  {
+   "line": 94,
+   "file": "day30-line094.mp3",
+   "sentence_id": "tr-a2-day30r-094",
+   "fr": "Evet, iki kere gittim.",
+   "ar": "أيوه، رحت مرتين",
+   "bytes": 11904
+  },
+  {
+   "line": 95,
+   "file": "day30-line095.mp3",
+   "sentence_id": "tr-a2-day30r-095",
+   "fr": "Geçen yıl yeni bir iş buldum.",
+   "ar": "السنة اللي فاتت لقيت شغل جديد",
+   "bytes": 14784
+  },
+  {
+   "line": 96,
+   "file": "day30-line096.mp3",
+   "sentence_id": "tr-a2-day30r-096",
+   "fr": "Üniversiteden iki yıl önce mezun oldum.",
+   "ar": "اتخرجت من الجامعة من سنتين",
+   "bytes": 21312
+  },
+  {
+   "line": 97,
+   "file": "day30-line097.mp3",
+   "sentence_id": "tr-a2-day30r-097",
+   "fr": "Beş yıl önce bu şehre taşındım.",
+   "ar": "اتنقلت المدينة دي من خمس سنين",
+   "bytes": 18624
+  },
+  {
+   "line": 98,
+   "file": "day30-line098.mp3",
+   "sentence_id": "tr-a2-day30r-098",
+   "fr": "Gün 23 : Tavsiyeler.",
+   "ar": "اليوم 23 : النصائح",
+   "bytes": 20928
+  },
+  {
+   "line": 99,
+   "file": "day30-line099.mp3",
+   "sentence_id": "tr-a2-day30r-099",
+   "fr": "Erken yatman lazım.",
+   "ar": "لازم تنام بدري",
+   "bytes": 13824
+  },
+  {
+   "line": 100,
+   "file": "day30-line100.mp3",
+   "sentence_id": "tr-a2-day30r-100",
+   "fr": "Bu kadar çok çalışmamalısın.",
+   "ar": "ما ينفعش تشتغل كده كتير",
+   "bytes": 16512
+  },
+  {
+   "line": 101,
+   "file": "day30-line101.mp3",
+   "sentence_id": "tr-a2-day30r-101",
+   "fr": "Telefonu yatmadan önce bırak.",
+   "ar": "سيب التليفون قبل النوم",
+   "bytes": 16128
+  },
+  {
+   "line": 102,
+   "file": "day30-line102.mp3",
+   "sentence_id": "tr-a2-day30r-102",
+   "fr": "Sigarayı bırakmalısın.",
+   "ar": "لازم تبطل تدخين",
+   "bytes": 13824
+  },
+  {
+   "line": 103,
+   "file": "day30-line103.mp3",
+   "sentence_id": "tr-a2-day30r-103",
+   "fr": "Gün 25 : İzin ve rica.",
+   "ar": "اليوم 25 : الاستئذان والطلبات",
+   "bytes": 22272
+  },
+  {
+   "line": 104,
+   "file": "day30-line104.mp3",
+   "sentence_id": "tr-a2-day30r-104",
+   "fr": "Tabii, açabilirsin.",
+   "ar": "طبعاً، افتح",
+   "bytes": 13248
+  },
+  {
+   "line": 105,
+   "file": "day30-line105.mp3",
+   "sentence_id": "tr-a2-day30r-105",
+   "fr": "Biraz yavaş konuşur musunuz?",
+   "ar": "ممكن تتكلم أبطأ شوية؟",
+   "bytes": 16512
+  },
+  {
+   "line": 106,
+   "file": "day30-line106.mp3",
+   "sentence_id": "tr-a2-day30r-106",
+   "fr": "Kapıyı kapatır mısın?",
+   "ar": "تقفل الباب؟",
+   "bytes": 12864
+  },
+  {
+   "line": 107,
+   "file": "day30-line107.mp3",
+   "sentence_id": "tr-a2-day30r-107",
+   "fr": "Kalemini ödünç alabilir miyim?",
+   "ar": "ممكن أستلف قلمك؟",
+   "bytes": 15744
+  },
+  {
+   "line": 108,
+   "file": "day30-line108.mp3",
+   "sentence_id": "tr-a2-day30r-108",
+   "fr": "Gün 26 : Duygular.",
+   "ar": "اليوم 26 : المشاعر",
+   "bytes": 24384
+  },
+  {
+   "line": 109,
+   "file": "day30-line109.mp3",
+   "sentence_id": "tr-a2-day30r-109",
+   "fr": "Biraz üzgünüm.",
+   "ar": "أنا حزين شوية",
+   "bytes": 10944
+  },
+  {
+   "line": 110,
+   "file": "day30-line110.mp3",
+   "sentence_id": "tr-a2-day30r-110",
+   "fr": "Seni özledim.",
+   "ar": "وحشتني",
+   "bytes": 11328
+  },
+  {
+   "line": 111,
+   "file": "day30-line111.mp3",
+   "sentence_id": "tr-a2-day30r-111",
+   "fr": "Sabırlı olmaya çalışıyorum.",
+   "ar": "بحاول أكون صبور",
+   "bytes": 14784
+  },
+  {
+   "line": 112,
+   "file": "day30-line112.mp3",
+   "sentence_id": "tr-a2-day30r-112",
+   "fr": "Çok heyecanlıyım.",
+   "ar": "أنا متحمس جداً",
+   "bytes": 10944
+  },
+  {
+   "line": 113,
+   "file": "day30-line113.mp3",
+   "sentence_id": "tr-a2-day30r-113",
+   "fr": "Gün 27 : Seyahat hazırlığı.",
+   "ar": "اليوم 27 : التحضير للسفر",
+   "bytes": 23232
+  },
+  {
+   "line": 114,
+   "file": "day30-line114.mp3",
+   "sentence_id": "tr-a2-day30r-114",
+   "fr": "Pasaportunu yanına aldın mı?",
+   "ar": "خدت جواز سفرك معاك؟",
+   "bytes": 13824
+  },
+  {
+   "line": 115,
+   "file": "day30-line115.mp3",
+   "sentence_id": "tr-a2-day30r-115",
+   "fr": "Biletimi internetten aldım.",
+   "ar": "اشتريت تذكرتي من النت",
+   "bytes": 16512
+  },
+  {
+   "line": 116,
+   "file": "day30-line116.mp3",
+   "sentence_id": "tr-a2-day30r-116",
+   "fr": "Kapı numarası kaç?",
+   "ar": "رقم البوابة كام؟",
+   "bytes": 11328
+  },
+  {
+   "line": 117,
+   "file": "day30-line117.mp3",
+   "sentence_id": "tr-a2-day30r-117",
+   "fr": "Havalimanına iki saat önce gitmeliyiz.",
+   "ar": "لازم نروح المطار قبلها بساعتين",
+   "bytes": 20928
+  },
+  {
+   "line": 118,
+   "file": "day30-line118.mp3",
+   "sentence_id": "tr-a2-day30r-118",
+   "fr": "Gün 28 : Posta ve banka.",
+   "ar": "اليوم 28 : البريد والبنك",
+   "bytes": 22464
+  },
+  {
+   "line": 119,
+   "file": "day30-line119.mp3",
+   "sentence_id": "tr-a2-day30r-119",
+   "fr": "Pul kaç lira?",
+   "ar": "الطابع بكام؟",
+   "bytes": 10752
+  },
+  {
+   "line": 120,
+   "file": "day30-line120.mp3",
+   "sentence_id": "tr-a2-day30r-120",
+   "fr": "Para çekmek istiyorum.",
+   "ar": "عايز أسحب فلوس",
+   "bytes": 13248
+  },
+  {
+   "line": 121,
+   "file": "day30-line121.mp3",
+   "sentence_id": "tr-a2-day30r-121",
+   "fr": "Şifrenizi girin.",
+   "ar": "اكتب الرقم السري",
+   "bytes": 11328
+  },
+  {
+   "line": 122,
+   "file": "day30-line122.mp3",
+   "sentence_id": "tr-a2-day30r-122",
+   "fr": "Bankamatik nerede?",
+   "ar": "فين ماكينة الصراف؟",
+   "bytes": 13248
+  },
+  {
+   "line": 123,
+   "file": "day30-line123.mp3",
+   "sentence_id": "tr-a2-day30r-123",
+   "fr": "Gün 29 : Haberler ve tekrar.",
+   "ar": "اليوم 29 : الأخبار والمراجعة",
+   "bytes": 23424
+  },
+  {
+   "line": 124,
+   "file": "day30-line124.mp3",
+   "sentence_id": "tr-a2-day30r-124",
+   "fr": "Dün büyük bir deprem oldu.",
+   "ar": "إمبارح حصل زلزال كبير",
+   "bytes": 15744
+  },
+  {
+   "line": 125,
+   "file": "day30-line125.mp3",
+   "sentence_id": "tr-a2-day30r-125",
+   "fr": "Seçim sonuçları açıklandı.",
+   "ar": "نتايج الانتخابات اتعلنت",
+   "bytes": 16512
+  },
+  {
+   "line": 126,
+   "file": "day30-line126.mp3",
+   "sentence_id": "tr-a2-day30r-126",
+   "fr": "Çok şey öğrendik.",
+   "ar": "اتعلمنا حاجات كتير",
+   "bytes": 12288
+  },
+  {
+   "line": 127,
+   "file": "day30-line127.mp3",
+   "sentence_id": "tr-a2-day30r-127",
+   "fr": "Bu yıl hava çok sıcak geçti.",
+   "ar": "السنة دي الجو كان حر أوي",
+   "bytes": 17472
+  },
+  {
+   "line": 128,
+   "file": "day30-line128.mp3",
+   "sentence_id": "tr-a2-day30r-128",
+   "fr": "Bitti.",
+   "ar": "كده خلصنا",
+   "bytes": 6528
+  }
+ ]
+}

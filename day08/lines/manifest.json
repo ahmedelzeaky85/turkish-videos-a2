@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "tr-a2-day08-s01",
+   "fr": "Otobüs durağı nerede?",
+   "ar": "فين موقف الأتوبيس؟",
+   "bytes": 16704
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "tr-a2-day08-s02",
+   "fr": "Bir bilet kaç lira?",
+   "ar": "التذكرة بكام ليرة؟",
+   "bytes": 14208
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "tr-a2-day08-s03",
+   "fr": "Havalimanına hangi otobüs gidiyor?",
+   "ar": "أنهي أتوبيس بيروح المطار؟",
+   "bytes": 20928
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "tr-a2-day08-s04",
+   "fr": "Tren saat kaçta kalkıyor?",
+   "ar": "القطر بيتحرك الساعة كام؟",
+   "bytes": 18624
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "tr-a2-day08-s05",
+   "fr": "Peron kaç numara?",
+   "ar": "الرصيف رقم كام؟",
+   "bytes": 14208
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "tr-a2-day08-s06",
+   "fr": "Taksiyle gitmek istiyorum.",
+   "ar": "عايز أروح بتاكسي",
+   "bytes": 16704
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "tr-a2-day08-s07",
+   "fr": "Bu yer boş mu?",
+   "ar": "المكان ده فاضي؟",
+   "bytes": 12288
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "tr-a2-day08-s08",
+   "fr": "Bir sonraki durakta ineceğim.",
+   "ar": "هنزل في المحطة الجاية",
+   "bytes": 16128
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "tr-a2-day08-s09",
+   "fr": "Otobüs yirmi dakika rötarlı.",
+   "ar": "الأتوبيس متأخر عشرين دقيقة",
+   "bytes": 20544
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "tr-a2-day08-s10",
+   "fr": "İstanbul'a bir gidiş dönüş bileti lütfen.",
+   "ar": "تذكرة ذهاب وعودة لإسطنبول من فضلك",
+   "bytes": 21312
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 7,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "tr-a2-day07-s01",
+   "fr": "Affedersiniz, postane nerede?",
+   "ar": "لو سمحت، فين البوسطة؟",
+   "bytes": 19392
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "tr-a2-day07-s02",
+   "fr": "Düz gidin.",
+   "ar": "امشي على طول",
+   "bytes": 10368
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "tr-a2-day07-s03",
+   "fr": "İkinci sokaktan sağa dönün.",
+   "ar": "لف يمين من الشارع التاني",
+   "bytes": 18432
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "tr-a2-day07-s04",
+   "fr": "Soldaki büyük binadır.",
+   "ar": "هي المبنى الكبير على الشمال",
+   "bytes": 16512
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "tr-a2-day07-s05",
+   "fr": "Buradan uzak mı?",
+   "ar": "هي بعيدة من هنا؟",
+   "bytes": 11904
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "tr-a2-day07-s06",
+   "fr": "Yürüyerek on dakika sürer.",
+   "ar": "بتاخد عشر دقايق مشي",
+   "bytes": 18432
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "tr-a2-day07-s07",
+   "fr": "Işıklardan sonra sola dönün.",
+   "ar": "بعد الإشارة لف شمال",
+   "bytes": 20544
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "tr-a2-day07-s08",
+   "fr": "Metro durağı karşıda.",
+   "ar": "محطة المترو قدام",
+   "bytes": 14784
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "tr-a2-day07-s09",
+   "fr": "Haritada gösterir misiniz?",
+   "ar": "ممكن تورجهالي على الخريطة؟",
+   "bytes": 15744
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "tr-a2-day07-s10",
+   "fr": "Çok teşekkür ederim, sağ olun.",
+   "ar": "شكراً جزيلاً، متشكر",
+   "bytes": 19584
+  }
+ ]
+}
