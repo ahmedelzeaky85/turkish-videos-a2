@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "tr-a2-day11-s01",
+   "fr": "Bu telefon ötekinden daha ucuz.",
+   "ar": "التليفون ده أرخص من اللي ده",
+   "bytes": 20544
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "tr-a2-day11-s02",
+   "fr": "İstanbul Ankara'dan daha büyük.",
+   "ar": "إسطنبول أكبر من أنقرة",
+   "bytes": 23232
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "tr-a2-day11-s03",
+   "fr": "Bu en güzel manzara.",
+   "ar": "دي أحلى منظر",
+   "bytes": 21504
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "tr-a2-day11-s04",
+   "fr": "Ben senden daha uzunum.",
+   "ar": "أنا أطول منك",
+   "bytes": 16512
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "tr-a2-day11-s05",
+   "fr": "Ahmet en hızlı koşuyor.",
+   "ar": "أحمد أسرع واحد في الجري",
+   "bytes": 19008
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "tr-a2-day11-s06",
+   "fr": "Bu ev kadar büyük değil.",
+   "ar": "مش في كبر البيت ده",
+   "bytes": 16704
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "tr-a2-day11-s07",
+   "fr": "Bugün dünden daha sıcak.",
+   "ar": "النهارده أحر من إمبارح",
+   "bytes": 20352
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "tr-a2-day11-s08",
+   "fr": "Hangisi daha iyi?",
+   "ar": "أنهي واحد أحسن؟",
+   "bytes": 12288
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "tr-a2-day11-s09",
+   "fr": "Bence bu daha rahat.",
+   "ar": "في رأيي ده أريح",
+   "bytes": 15744
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "tr-a2-day11-s10",
+   "fr": "Kardeşim benden daha genç.",
+   "ar": "أخويا أصغر مني",
+   "bytes": 19008
+  }
+ ]
+}
