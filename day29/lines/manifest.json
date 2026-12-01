@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "tr-a2-day29-s01",
+   "fr": "Bugün haberleri izledin mi?",
+   "ar": "شفت الأخبار النهارده؟",
+   "bytes": 16128
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "tr-a2-day29-s02",
+   "fr": "Dün büyük bir deprem oldu.",
+   "ar": "إمبارح حصل زلزال كبير",
+   "bytes": 15744
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "tr-a2-day29-s03",
+   "fr": "Gazetede ilginç bir haber okudum.",
+   "ar": "قريت خبر مهم في الجرنيال",
+   "bytes": 21312
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "tr-a2-day29-s04",
+   "fr": "Bu yıl hava çok sıcak geçti.",
+   "ar": "السنة دي الجو كان حر أوي",
+   "bytes": 20928
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "tr-a2-day29-s05",
+   "fr": "Yeni bir sergi açıldı.",
+   "ar": "اتفتح معرض جديد",
+   "bytes": 15552
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "tr-a2-day29-s06",
+   "fr": "Seçim sonuçları açıklandı.",
+   "ar": "نتايج الانتخابات اتعلنت",
+   "bytes": 16128
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "tr-a2-day29-s07",
+   "fr": "Bence bu haber doğru değil.",
+   "ar": "في رأيي الخبر ده مش صح",
+   "bytes": 17088
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "tr-a2-day29-s08",
+   "fr": "Yarınki maç için biletim var.",
+   "ar": "عندي تذكرة لماتش بكرة",
+   "bytes": 18432
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "tr-a2-day29-s09",
+   "fr": "Çok şey öğrendik.",
+   "ar": "اتعلمنا حاجات كتير",
+   "bytes": 14208
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "tr-a2-day29-s10",
+   "fr": "Yarın son gün, tekrar edelim.",
+   "ar": "بكرة آخر يوم، نراجع",
+   "bytes": 19392
+  }
+ ]
+}
