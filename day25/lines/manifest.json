@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "tr-a2-day25-s01",
+   "fr": "Pencereyi açabilir miyim?",
+   "ar": "ممكن أفتح الشباك؟",
+   "bytes": 15168
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "tr-a2-day25-s02",
+   "fr": "Tabii, açabilirsin.",
+   "ar": "طبعاً، افتح",
+   "bytes": 14208
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "tr-a2-day25-s03",
+   "fr": "Burada sigara içilmez.",
+   "ar": "التدخين ممنوع هنا",
+   "bytes": 16128
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "tr-a2-day25-s04",
+   "fr": "Kalemini ödünç alabilir miyim?",
+   "ar": "ممكن أستلف قلمك؟",
+   "bytes": 16512
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "tr-a2-day25-s05",
+   "fr": "Bana yardım eder misiniz?",
+   "ar": "ممكن تساعدني؟",
+   "bytes": 16128
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "tr-a2-day25-s06",
+   "fr": "Biraz yavaş konuşur musunuz?",
+   "ar": "ممكن تتكلم أبطأ شوية؟",
+   "bytes": 16704
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "tr-a2-day25-s07",
+   "fr": "Tekrar eder misiniz?",
+   "ar": "ممكن تعيد؟",
+   "bytes": 13824
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "tr-a2-day25-s08",
+   "fr": "Telefonumu şarj etmem mümkün mü?",
+   "ar": "ممكن أشحن تليفوني؟",
+   "bytes": 19968
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "tr-a2-day25-s09",
+   "fr": "Kapıyı kapatır mısın?",
+   "ar": "تقفل الباب؟",
+   "bytes": 13632
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "tr-a2-day25-s10",
+   "fr": "Rica ederim.",
+   "ar": "العفو",
+   "bytes": 10944
+  }
+ ]
+}

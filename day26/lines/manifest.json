@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "tr-a2-day26-s01",
+   "fr": "Bugün çok mutluyum.",
+   "ar": "أنا سعيد أوي النهارده",
+   "bytes": 14208
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "tr-a2-day26-s02",
+   "fr": "Biraz üzgünüm.",
+   "ar": "أنا حزين شوية",
+   "bytes": 12672
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "tr-a2-day26-s03",
+   "fr": "Sınavdan çok korkuyorum.",
+   "ar": "أنا خايف من الامتحان أوي",
+   "bytes": 16512
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "tr-a2-day26-s04",
+   "fr": "Çok heyecanlıyım.",
+   "ar": "أنا متحمس جداً",
+   "bytes": 12672
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "tr-a2-day26-s05",
+   "fr": "Neden bu kadar sinirlisin?",
+   "ar": "ليه متعصب كده؟",
+   "bytes": 15744
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "tr-a2-day26-s06",
+   "fr": "Seni özledim.",
+   "ar": "وحشتني",
+   "bytes": 11712
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "tr-a2-day26-s07",
+   "fr": "Kendimi yalnız hissediyorum.",
+   "ar": "حاسس إني لوحدي",
+   "bytes": 17664
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "tr-a2-day26-s08",
+   "fr": "Haberi duyunca şaşırdım.",
+   "ar": "اتفاجئت لما سمعت الخبر",
+   "bytes": 14592
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "tr-a2-day26-s09",
+   "fr": "Sabırlı olmaya çalışıyorum.",
+   "ar": "بحاول أكون صبور",
+   "bytes": 17664
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "tr-a2-day26-s10",
+   "fr": "Sana çok minnettarım.",
+   "ar": "أنا ممتن ليك جداً",
+   "bytes": 15552
+  }
+ ]
+}
