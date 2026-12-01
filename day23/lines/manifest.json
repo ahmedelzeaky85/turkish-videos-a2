@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "tr-a2-day23-s01",
+   "fr": "Daha çok sebze yemelisin.",
+   "ar": "لازم تاكل خضار أكتر",
+   "bytes": 16704
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "tr-a2-day23-s02",
+   "fr": "Erken yatman lazım.",
+   "ar": "لازم تنام بدري",
+   "bytes": 14784
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "tr-a2-day23-s03",
+   "fr": "Bence doktora gitmelisin.",
+   "ar": "في رأيي لازم تروح للدكتور",
+   "bytes": 16512
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "tr-a2-day23-s04",
+   "fr": "Sigarayı bırakmalısın.",
+   "ar": "لازم تبطل تدخين",
+   "bytes": 15744
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "tr-a2-day23-s05",
+   "fr": "Her gün biraz yürümelisin.",
+   "ar": "لازم تمشي شوية كل يوم",
+   "bytes": 17664
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "tr-a2-day23-s06",
+   "fr": "Bu kadar çok çalışmamalısın.",
+   "ar": "ما ينفعش تشتغل كده كتير",
+   "bytes": 17088
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "tr-a2-day23-s07",
+   "fr": "Bence bu elbiseyi almalısın.",
+   "ar": "في رأيي خد الفستان ده",
+   "bytes": 17472
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "tr-a2-day23-s08",
+   "fr": "Daha çok su içmeni öneririm.",
+   "ar": "بنصحك تشرب مية أكتر",
+   "bytes": 17664
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "tr-a2-day23-s09",
+   "fr": "Telefonu yatmadan önce bırak.",
+   "ar": "سيب التليفون قبل النوم",
+   "bytes": 19008
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "tr-a2-day23-s10",
+   "fr": "Bence haklısın.",
+   "ar": "في رأيي إنت عندك حق",
+   "bytes": 12864
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "level": "a2",
+ "day": 24,
+ "count": 22,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "tr-a2-day24-s01",
+   "fr": "Cumartesi akşamı bize gelir misin?",
+   "ar": "تيجي عندنا السبت بالليل؟",
+   "bytes": 20352
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "tr-a2-day24-s02",
+   "fr": "Çok isterdim ama müsait değilim.",
+   "ar": "كنت أتمنى بس مش فاضي",
+   "bytes": 19392
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "tr-a2-day24-s03",
+   "fr": "Doğum günüme davetlisin. Saat sekizde başlıyor.",
+   "ar": "إنت مدعو لعيد ميلادي. بيبدأ الساعة تمانية",
+   "bytes": 30528
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "tr-a2-day24-s04",
+   "fr": "Davetin için teşekkür ederim. Yanıma bir şey getireyim mi?",
+   "ar": "شكراً على الدعوة. أجيب معايا حاجة؟",
+   "bytes": 27648
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "tr-a2-day24-s05",
+   "fr": "Hayır, gerek yok. Adresi sana göndereceğim.",
+   "ar": "لأ، مفيش داعي. هبعتلك العنوان",
+   "bytes": 26304
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "tr-a2-day24-s06",
+   "fr": "Hiç Türkiye'ye gittin mi?",
+   "ar": "روحتي تركيا قبل كده؟",
+   "bytes": 16128
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "tr-a2-day24-s07",
+   "fr": "Evet, iki kere gittim. Hayatımın en güzel gezisiydi.",
+   "ar": "أيوه، رحت مرتين. كانت أحلى رحلة في حياتي",
+   "bytes": 34944
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "tr-a2-day24-s08",
+   "fr": "Ben daha önce hiç uçağa binmedim.",
+   "ar": "أنا عمري ما ركبت طيارة",
+   "bytes": 21888
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "tr-a2-day24-s09",
+   "fr": "Bence bir gün gitmelisin. Pasaportun hazır mı?",
+   "ar": "في رأيي لازم تسافر يوم. جواز سفرك جاهز؟",
+   "bytes": 28224
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "tr-a2-day24-s10",
+   "fr": "Hayır, daha değil. Vize de lazım.",
+   "ar": "لأ، لسه. ومحتاج تأشيرة كمان",
+   "bytes": 23232
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "tr-a2-day24-s11",
+   "fr": "Önce biletini internetten al.",
+   "ar": "اشتري تذكرتك من النت الأول",
+   "bytes": 18432
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "tr-a2-day24-s12",
+   "fr": "Bence haklısın. Valizimi de hazırlamalıyım.",
+   "ar": "في رأيي عندك حق. ولازم أجهز شنطتي كمان",
+   "bytes": 27072
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "tr-a2-day24-s13",
+   "fr": "Bugün çok mutluyum. Seni özledim.",
+   "ar": "أنا سعيدة أوي النهارده. وحشتني",
+   "bytes": 24384
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "tr-a2-day24-s14",
+   "fr": "Ben de seni özledim. Biraz heyecanlıyım.",
+   "ar": "وإنتي كمان وحشتيني. أنا متحمس شوية",
+   "bytes": 20544
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "tr-a2-day24-s15",
+   "fr": "Daha çok su içmelisin, çok yorgunsun.",
+   "ar": "لازم تشرب مية أكتر، إنت تعبان",
+   "bytes": 24192
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "tr-a2-day24-s16",
+   "fr": "Evet, erken yatmam lazım.",
+   "ar": "أيوه، لازم أنام بدري",
+   "bytes": 21504
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "tr-a2-day24-s17",
+   "fr": "Pencereyi açabilir miyim?",
+   "ar": "ممكن أفتح الشباك؟",
+   "bytes": 15552
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "tr-a2-day24-s18",
+   "fr": "Tabii, açabilirsin.",
+   "ar": "طبعاً، افتحي",
+   "bytes": 14592
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "tr-a2-day24-s19",
+   "fr": "Biraz yavaş konuşur musun?",
+   "ar": "ممكن تتكلم أبطأ شوية؟",
+   "bytes": 17472
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "tr-a2-day24-s20",
+   "fr": "Tabii. Tekrar edeyim mi?",
+   "ar": "طبعاً. أعيد؟",
+   "bytes": 15552
+  },
+  {
+   "line": 21,
+   "file": "day24-line021.mp3",
+   "sentence_id": "tr-a2-day24-s21",
+   "fr": "Hayır, anladım. Çok teşekkürler.",
+   "ar": "لأ، فهمت. شكراً جداً",
+   "bytes": 22848
+  },
+  {
+   "line": 22,
+   "file": "day24-line022.mp3",
+   "sentence_id": "tr-a2-day24-s22",
+   "fr": "Rica ederim. Yarın görüşürüz!",
+   "ar": "العفو. نتقابل بكرة!",
+   "bytes": 21312
+  }
+ ]
+}
