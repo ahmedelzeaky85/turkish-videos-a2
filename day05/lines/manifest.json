@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "tr-a2-day05-s01",
+   "fr": "Başım çok ağrıyor.",
+   "ar": "راسي بتوجعني أوي",
+   "bytes": 13632
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "tr-a2-day05-s02",
+   "fr": "Ateşim var.",
+   "ar": "عندي حرارة",
+   "bytes": 10752
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "tr-a2-day05-s03",
+   "fr": "Doktora gitmem lazım.",
+   "ar": "لازم أروح للدكتور",
+   "bytes": 14592
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "tr-a2-day05-s04",
+   "fr": "Randevu almak istiyorum.",
+   "ar": "عايز أحجز موعد",
+   "bytes": 15744
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "tr-a2-day05-s05",
+   "fr": "Boğazım ağrıyor.",
+   "ar": "زوري بيوجعني",
+   "bytes": 13824
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "tr-a2-day05-s06",
+   "fr": "Ne zamandır hastasınız?",
+   "ar": "من إمتى وإنت تعبان؟",
+   "bytes": 16704
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "tr-a2-day05-s07",
+   "fr": "Bu ilacı günde üç kere için.",
+   "ar": "خد الدوا ده تلات مرات في اليوم",
+   "bytes": 22848
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "tr-a2-day05-s08",
+   "fr": "Bol su içmelisiniz.",
+   "ar": "لازم تشرب مية كتير",
+   "bytes": 14592
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "tr-a2-day05-s09",
+   "fr": "Üç gün dinlenin.",
+   "ar": "ارتاح تلات أيام",
+   "bytes": 12864
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "tr-a2-day05-s10",
+   "fr": "Geçmiş olsun!",
+   "ar": "سلامتك!",
+   "bytes": 11712
+  }
+ ]
+}
