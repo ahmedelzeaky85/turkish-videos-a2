@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "tr-a2-day19-s01",
+   "fr": "Şehrimiz çok kalabalık.",
+   "ar": "مدينتنا زحمة جداً",
+   "bytes": 17088
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "tr-a2-day19-s02",
+   "fr": "Merkezde güzel bir park var.",
+   "ar": "في وسط البلد فيه حديقة حلوة",
+   "bytes": 18624
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "tr-a2-day19-s03",
+   "fr": "Müze pazartesi günleri kapalı.",
+   "ar": "المتحف مقفول أيام الإتنين",
+   "bytes": 22464
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "tr-a2-day19-s04",
+   "fr": "Caddede çok mağaza var.",
+   "ar": "في الشارع محلات كتير",
+   "bytes": 17472
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "tr-a2-day19-s05",
+   "fr": "Köprüden geçmek on dakika sürüyor.",
+   "ar": "عبور الكوبري بياخد عشر دقايق",
+   "bytes": 25344
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "tr-a2-day19-s06",
+   "fr": "Eski şehir çok tarihî.",
+   "ar": "المدينة القديمة تاريخية جداً",
+   "bytes": 18048
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "tr-a2-day19-s07",
+   "fr": "Bu sokakta trafik çok yoğun.",
+   "ar": "الزحمة شديدة في الشارع ده",
+   "bytes": 17664
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "tr-a2-day19-s08",
+   "fr": "Sahilde yürümeyi severim.",
+   "ar": "بحب أمشي على الشاطئ",
+   "bytes": 16128
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "tr-a2-day19-s09",
+   "fr": "Hastane buraya yakın.",
+   "ar": "المستشفى قريب من هنا",
+   "bytes": 15168
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "tr-a2-day19-s10",
+   "fr": "Şehir merkezine otobüsle gidebilirsin.",
+   "ar": "تقدر تروح وسط البلد بالأتوبيس",
+   "bytes": 21504
+  }
+ ]
+}

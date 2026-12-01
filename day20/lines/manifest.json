@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 20,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day20-line001.mp3",
+   "sentence_id": "tr-a2-day20-s01",
+   "fr": "Musluk damlatıyor.",
+   "ar": "الحنفية بتنقط",
+   "bytes": 14592
+  },
+  {
+   "line": 2,
+   "file": "day20-line002.mp3",
+   "sentence_id": "tr-a2-day20-s02",
+   "fr": "Elektrik kesildi.",
+   "ar": "الكهربا اتقطعت",
+   "bytes": 12288
+  },
+  {
+   "line": 3,
+   "file": "day20-line003.mp3",
+   "sentence_id": "tr-a2-day20-s03",
+   "fr": "İnternet çalışmıyor.",
+   "ar": "النت مش شغال",
+   "bytes": 14592
+  },
+  {
+   "line": 4,
+   "file": "day20-line004.mp3",
+   "sentence_id": "tr-a2-day20-s04",
+   "fr": "Çamaşır makinesi bozuldu.",
+   "ar": "الغسالة باظت",
+   "bytes": 17472
+  },
+  {
+   "line": 5,
+   "file": "day20-line005.mp3",
+   "sentence_id": "tr-a2-day20-s05",
+   "fr": "Tamirci çağırmamız lazım.",
+   "ar": "لازم نجيب فني",
+   "bytes": 15552
+  },
+  {
+   "line": 6,
+   "file": "day20-line006.mp3",
+   "sentence_id": "tr-a2-day20-s06",
+   "fr": "Kapı kilitli kaldı.",
+   "ar": "الباب اتقفل علينا",
+   "bytes": 13824
+  },
+  {
+   "line": 7,
+   "file": "day20-line007.mp3",
+   "sentence_id": "tr-a2-day20-s07",
+   "fr": "Komşum çok gürültü yapıyor.",
+   "ar": "جاري بيعمل دوشة كتير",
+   "bytes": 19008
+  },
+  {
+   "line": 8,
+   "file": "day20-line008.mp3",
+   "sentence_id": "tr-a2-day20-s08",
+   "fr": "Ev sahibiyle konuşacağım.",
+   "ar": "هتكلم مع صاحب البيت",
+   "bytes": 16128
+  },
+  {
+   "line": 9,
+   "file": "day20-line009.mp3",
+   "sentence_id": "tr-a2-day20-s09",
+   "fr": "Isıtma sistemi yeterince ısıtmıyor.",
+   "ar": "التدفئة مش بتدفي كفاية",
+   "bytes": 23232
+  },
+  {
+   "line": 10,
+   "file": "day20-line010.mp3",
+   "sentence_id": "tr-a2-day20-s10",
+   "fr": "Sorunu bugün çözebilir misiniz?",
+   "ar": "ممكن تحلوا المشكلة النهارده؟",
+   "bytes": 19008
+  }
+ ]
+}
