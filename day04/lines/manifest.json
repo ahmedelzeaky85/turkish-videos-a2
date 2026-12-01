@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "tr-a2-day04-s01",
+   "fr": "Bugün hava nasıl?",
+   "ar": "الجو عامل إيه النهارده؟",
+   "bytes": 13824
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "tr-a2-day04-s02",
+   "fr": "Hava güneşli ve sıcak.",
+   "ar": "الجو مشمس وحر",
+   "bytes": 19584
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "tr-a2-day04-s03",
+   "fr": "Yarın yağmur yağacak.",
+   "ar": "بكرة هتمطر",
+   "bytes": 17472
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "tr-a2-day04-s04",
+   "fr": "Kışın çok kar yağıyor.",
+   "ar": "في الشتا الثلج بينزل كتير",
+   "bytes": 18048
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "tr-a2-day04-s05",
+   "fr": "Dışarısı çok rüzgârlı.",
+   "ar": "برا فيه هوا جامد",
+   "bytes": 15168
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "tr-a2-day04-s06",
+   "fr": "Şemsiyeni unutma.",
+   "ar": "ما تنساش الشمسية",
+   "bytes": 13248
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "tr-a2-day04-s07",
+   "fr": "Bu hafta hava soğuk olacak.",
+   "ar": "الأسبوع ده الجو هيبقى بارد",
+   "bytes": 19392
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "tr-a2-day04-s08",
+   "fr": "Sonbaharı en çok seviyorum.",
+   "ar": "أكتر فصل بحبه الخريف",
+   "bytes": 19008
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "tr-a2-day04-s09",
+   "fr": "Yazın hava çok nemli.",
+   "ar": "في الصيف الجو رطب أوي",
+   "bytes": 17664
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "tr-a2-day04-s10",
+   "fr": "Hava durumuna baktın mı?",
+   "ar": "بصيت على حالة الطقس؟",
+   "bytes": 14208
+  }
+ ]
+}
