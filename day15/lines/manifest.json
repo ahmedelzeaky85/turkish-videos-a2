@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 15,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "tr-a2-day15-s01",
+   "fr": "Ne iş yapıyorsunuz?",
+   "ar": "بتشتغل إيه؟",
+   "bytes": 12864
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "tr-a2-day15-s02",
+   "fr": "Bir bankada çalışıyorum.",
+   "ar": "بشتغل في بنك",
+   "bytes": 14784
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "tr-a2-day15-s03",
+   "fr": "Mesai sabah dokuzda başlıyor.",
+   "ar": "الدوام بيبدأ الساعة تسعة الصبح",
+   "bytes": 20352
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "tr-a2-day15-s04",
+   "fr": "Bugün toplantım var.",
+   "ar": "عندي اجتماع النهارده",
+   "bytes": 13632
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "tr-a2-day15-s05",
+   "fr": "Patronum çok anlayışlı.",
+   "ar": "مديري متفهم أوي",
+   "bytes": 16704
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "tr-a2-day15-s06",
+   "fr": "İş arıyorum.",
+   "ar": "بدور على شغل",
+   "bytes": 10368
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "tr-a2-day15-s07",
+   "fr": "Özgeçmişimi gönderdim.",
+   "ar": "بعت السيرة الذاتية بتاعتي",
+   "bytes": 15168
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "tr-a2-day15-s08",
+   "fr": "Maaşım yeterli değil.",
+   "ar": "مرتبي مش كفاية",
+   "bytes": 16512
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "tr-a2-day15-s09",
+   "fr": "Ofise metroyla gidiyorum.",
+   "ar": "بروح المكتب بالمترو",
+   "bytes": 16512
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "tr-a2-day15-s10",
+   "fr": "Hafta sonu çalışmıyorum.",
+   "ar": "مش بشتغل في الويك إند",
+   "bytes": 14208
+  }
+ ]
+}

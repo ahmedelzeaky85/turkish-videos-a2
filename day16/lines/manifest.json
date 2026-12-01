@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "tr-a2-day16-s01",
+   "fr": "Alo, ben Sara.",
+   "ar": "ألو، أنا سارة",
+   "bytes": 14592
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "tr-a2-day16-s02",
+   "fr": "Ahmet Bey ile görüşebilir miyim?",
+   "ar": "ممكن أتكلم مع أستاذ أحمد؟",
+   "bytes": 17088
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "tr-a2-day16-s03",
+   "fr": "Şu an toplantıda.",
+   "ar": "هو في اجتماع دلوقتي",
+   "bytes": 13824
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "tr-a2-day16-s04",
+   "fr": "Daha sonra tekrar arayabilir misiniz?",
+   "ar": "ممكن تتصل تاني بعدين؟",
+   "bytes": 21312
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "tr-a2-day16-s05",
+   "fr": "Mesaj bırakmak ister misiniz?",
+   "ar": "تحب تسيب رسالة؟",
+   "bytes": 16512
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "tr-a2-day16-s06",
+   "fr": "Sesiniz çok kesiliyor.",
+   "ar": "صوتك بيقطع أوي",
+   "bytes": 14784
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "tr-a2-day16-s07",
+   "fr": "Telefonumun şarjı bitiyor.",
+   "ar": "شحن تليفوني بيخلص",
+   "bytes": 19392
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "tr-a2-day16-s08",
+   "fr": "Numaranızı alabilir miyim?",
+   "ar": "ممكن آخد رقمك؟",
+   "bytes": 15744
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "tr-a2-day16-s09",
+   "fr": "Yanlış numara aradınız.",
+   "ar": "إنت اتصلت برقم غلط",
+   "bytes": 15168
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "tr-a2-day16-s10",
+   "fr": "Sizi sonra arayacağım.",
+   "ar": "هكلمك بعدين",
+   "bytes": 15168
+  }
+ ]
+}
